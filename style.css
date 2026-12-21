@@ -347,3 +347,25 @@ header.solid{background:rgba(11,10,9,.92);color:var(--ivory);border-bottom:1px s
 @media(max-width:560px){.hero-copy h1{font-size:clamp(27px,8.3vw,38px);letter-spacing:-.03em}.hero-copy .eyebrow{font-size:8.5px;letter-spacing:.22em}}
 @media(max-width:560px){.hero-copy h1{font-size:6.55vw;white-space:nowrap}}
 @media(max-width:560px){.hero-copy h1{font-size:5.95vw}}
+
+/* audit fix v4 */
+header{background:rgba(11,10,9,.88);backdrop-filter:blur(12px);padding-top:14px;padding-bottom:14px;border-bottom:1px solid rgba(245,166,35,.28)}
+.eyebrow{color:#7a4a00}.dated{color:#7a4a00}.offer-row .no,.offer-row .meta,.counter span,.pack .price small{color:#7a4a00}
+.inquiry .eyebrow,footer h4,.hero-copy .eyebrow,.media-band .eyebrow,.spec .tag{color:var(--amber)}
+.spec img.bgv{width:100%;height:100%;object-fit:cover}
+.sticky-wa{position:fixed;right:18px;bottom:18px;z-index:200;background:#25d366;color:#0b0a09;font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:14px 20px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.sticky-wa:hover{background:var(--amber)}
+.price-strip{background:var(--graphite);color:var(--ivory);border-block:1px solid rgba(245,166,35,.35)}
+.ps-grid{display:grid;grid-template-columns:repeat(3,1fr)}
+.ps-grid a{padding:26px 28px;border-left:1px solid rgba(242,237,228,.14);display:block}
+.ps-grid a:first-child{border-left:0}
+.ps-grid small{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--amber)}
+.ps-grid b{display:block;font-family:var(--serif);font-size:clamp(26px,3vw,40px);margin:8px 0 4px}
+.ps-grid span{font-size:13px;color:rgba(242,237,228,.75)}
+.rev-row{display:flex;gap:22px;align-items:center;flex-wrap:wrap;border:1px solid var(--line);padding:26px 28px}
+.rev-row b{font-family:var(--serif);font-size:44px}.rev-row span{color:#5c5344;font-size:14px}
+.faq-list details{border-top:1px solid var(--line);padding:20px 4px}
+.faq-list summary{font-family:var(--serif);font-size:clamp(19px,2.4vw,27px);cursor:pointer}
+.faq-list p{margin-top:12px;max-width:72ch;color:#3d362b;line-height:1.65}
+@media(max-width:760px){.ps-grid{grid-template-columns:1fr}.ps-grid a{border-left:0;border-top:1px solid rgba(242,237,228,.14)}.sticky-wa{right:12px;bottom:12px;padding:12px 16px}}
+.hero-copy .eyebrow{display:inline-block;background:rgba(11,10,9,.72);padding:8px 14px;border-radius:999px}
